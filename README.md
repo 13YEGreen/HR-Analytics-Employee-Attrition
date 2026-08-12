@@ -5,7 +5,7 @@ Bu layihədə IBM HR Analytics məlumat bazasından istifadə edilərək şirkə
 İstifadə Olunan Texnologiyalar:
 1. Proqramlaşdırma dili - Python;
 2. Data manipulyasiyası - Pandas, NumPy;
-3. Data vizuallaşdırılması - Seaborn, Matplotlib.
+3. Data vizuallaşdırılması - Seaborn, Matplotlib. 
 
 Əsas biznes nəticələri:
 
